@@ -1,0 +1,24 @@
+=Running the Host (computer with Vive Pro Eye)=
+#Download the project.
+#Make sure your system is correctly configured to use the Vive Pro Eye: 
+##https://www.vive.com/us/support/vive/category_howto/setting-up-for-the-first-time.html
+##https://enterprise.vive.com/eu/setup/vive-pro/
+#Make sure your system is correctly configured to use the Eye Tracker (Do the calibration in the SteamVR Home). [[https://vr.tobii.com/sdk/media/getting-started/vive-pro-eye-calibration.png]]
+#Run the project, scene NetworkTest (Scene/NetworkTest).
+#Locate the Networking GameObject. <br/>[[https://user-images.githubusercontent.com/6709970/100061203-109f7580-2e71-11eb-9d47-8fd7f620889c.png]]
+#In the Inspector look for the buttons "Start Host", "Start Server", "Start Client". <br/>[[https://user-images.githubusercontent.com/6709970/100061358-480e2200-2e71-11eb-959c-3e8cc709f5ad.png]]
+#First lest start the host (Client and Server at the same time). Click the "Start Host".
+#Use the arrows to move your player and your eyes to move your weapon.
+
+=Running the Client (another computer with Vive Pro Eye)=
+#Repeat the steps 1-6 from '''Running the Host (computer with Vive Pro Eye)'''.
+#BEFORE clicking in the "Start Client" button, locate the "Connect Address" label and instead of "127.0.0.1" write the IP of the Host computer. <br/>[[https://user-images.githubusercontent.com/6709970/100061358-480e2200-2e71-11eb-959c-3e8cc709f5ad.png]]
+#Click the "Start Client" button.
+#Use the arrows to move your player and your eyes to move your weapon.
+
+=Running the Client (same computer as the Host or another computer WITHOUT Vive Pro Eye)=
+#Download this project https://github.com/Calvino85/GodRayEvadeNoHMD
+#Repeat the steps 4-6 from '''Running the Host (computer with Vive Pro Eye)'''.
+#BEFORE clicking in the "Start Client" button, locate the "Connect Address" label and instead of "127.0.0.1" write the IP of the Host computer. If it is the same computer as the Host, leave the original "127.0.0.1"<br/>[[https://user-images.githubusercontent.com/6709970/100061358-480e2200-2e71-11eb-959c-3e8cc709f5ad.png]]
+#Click the "Start Client" button.
+#Use the arrows to move your player and your MOUSE to move your weapon.
